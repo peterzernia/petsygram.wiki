@@ -1,0 +1,2 @@
+![comment](https://user-images.githubusercontent.com/43378846/47241505-3b928200-d3ec-11e8-9369-0836a6e0ee03.png)
+![comment_delete](https://user-images.githubusercontent.com/43378846/47241511-40573600-d3ec-11e8-8c55-e8590b991789.png)
