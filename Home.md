@@ -1,1 +1,1 @@
-Welcome to the petsygram wiki!
+![](https://user-images.githubusercontent.com/43378846/47241190-15b8ad80-d3eb-11e8-975d-7f3c81d919ed.png)
